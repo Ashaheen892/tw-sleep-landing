@@ -271,7 +271,7 @@ const templates = [
 
 writeBundle({
   slug: "tw-sleep-landing",
-  name: { ar: "مجموعة المراتب والنوم", en: "Mattresses and sleep" },
+  name: { ar: "مجموعة المراتب والنوم", en: "Saji Mattresses and sleep" },
   description: {
     ar: "صفحتا هبوط لمتاجر المراتب. سُبات تعرض مقياس الصلابة وحاسبة دورات النوم وطبقات المرتبة والمقاسات وليالي التجربة، وغيمة تختصر الطريق إلى المقاسات والتجربة والآراء.",
     en: "Two landing pages for mattress stores. Subat shows a firmness finder, a sleep-cycle clock, mattress layers, sizes and the trial nights. Ghaima goes straight to sizes, the trial and reviews.",
