@@ -157,6 +157,19 @@ const components = [
     ],
   },
   {
+    title: "قصص قبل النوم (ريلز)",
+    icon: "sicon-image",
+    name: "sleep-reels",
+    props: { "min-height": "560px" },
+    fields: reelsFields({ kicker: ["قبل النوم", "Before bed"], title: ["قصص قصيرة عن نوم أعمق", "Short stories about deeper sleep"], text: ["", ""],
+      items: [
+        ["https://videos.pexels.com/video-files/6603298/6603298-sd_540_960_30fps.mp4", "https://images.pexels.com/videos/6603298/pexels-photo-6603298.jpeg?auto=compress&cs=tinysrgb&w=600", ["الاستلقاء", "Lying down"], ["أول ليلة", "The first night"], ["الصلابة", "Firmness"], "#firmness"],
+        ["https://videos.pexels.com/video-files/6718232/6718232-sd_506_960_25fps.mp4", "https://images.pexels.com/videos/6718232/pexels-photo-6718232.jpeg?auto=compress&cs=tinysrgb&w=600", ["الحلم", "Dreaming"], ["بلا تقلّب", "No tossing"], ["الطبقات", "Layers"], "#layers"],
+        ["https://videos.pexels.com/video-files/7131629/7131629-sd_506_960_30fps.mp4", "https://images.pexels.com/videos/7131629/pexels-photo-7131629.jpeg?auto=compress&cs=tinysrgb&w=600", ["الاستيقاظ", "Waking up"], ["صباح نشيط", "A fresh morning"], ["", ""], ""],
+        ["https://videos.pexels.com/video-files/7131825/7131825-sd_506_960_30fps.mp4", "https://images.pexels.com/videos/7131825/pexels-photo-7131825.jpeg?auto=compress&cs=tinysrgb&w=600", ["الراحة", "Resting"], ["قيلولة العصر", "Afternoon nap"], ["التجربة", "Trial"], "#trial"],
+      ] }),
+  },
+  {
     title: "أسئلة النوم",
     icon: "sicon-help",
     name: "sleep-faq",
@@ -224,6 +237,13 @@ const components = [
     }),
   },
   {
+    title: "ضوء القمر (نافذة الخصم)",
+    icon: "sicon-star",
+    name: "sleep-offer",
+    props: { "min-height": "320px" },
+    fields: offerFields({ kicker: ["عرض الليلة فقط", "Tonight only"], title: ["خصم على مرتبتك", "Off your mattress"], text: ["استخدم الكود ونهديك مخدتين مع المرتبة.", "Use the code and get two pillows with the mattress."], percent: ["٢٥٪", "25%"], code: "SUBAT25", note: ["على المراتب المزدوجة فأكبر.", "On double size and up."], button: ["اختر مرتبتك", "Choose your mattress"], image: IMG.pillow }),
+  },
+  {
     title: "فوتر القمر",
     icon: "sicon-store",
     name: "moon-footer",
@@ -240,26 +260,6 @@ const components = [
       waMessage: ["مرحباً، عندي سؤال عن المراتب", "Hello, I have a question about mattresses"],
       waBg: "#3f4a8a", waInk: "#ffffff", topBg: "#e9c46a", topInk: "#1c1f3a",
     }),
-  },
-  {
-    title: "قصص قبل النوم (ريلز)",
-    icon: "sicon-image",
-    name: "sleep-reels",
-    props: { "min-height": "560px" },
-    fields: reelsFields({ kicker: ["قبل النوم", "Before bed"], title: ["قصص قصيرة عن نوم أعمق", "Short stories about deeper sleep"], text: ["", ""],
-      items: [
-        ["https://videos.pexels.com/video-files/6603298/6603298-sd_540_960_30fps.mp4", "https://images.pexels.com/videos/6603298/pexels-photo-6603298.jpeg?auto=compress&cs=tinysrgb&w=600", ["الاستلقاء", "Lying down"], ["أول ليلة", "The first night"], ["الصلابة", "Firmness"], "#firmness"],
-        ["https://videos.pexels.com/video-files/6718232/6718232-sd_506_960_25fps.mp4", "https://images.pexels.com/videos/6718232/pexels-photo-6718232.jpeg?auto=compress&cs=tinysrgb&w=600", ["الحلم", "Dreaming"], ["بلا تقلّب", "No tossing"], ["الطبقات", "Layers"], "#layers"],
-        ["https://videos.pexels.com/video-files/7131629/7131629-sd_506_960_30fps.mp4", "https://images.pexels.com/videos/7131629/pexels-photo-7131629.jpeg?auto=compress&cs=tinysrgb&w=600", ["الاستيقاظ", "Waking up"], ["صباح نشيط", "A fresh morning"], ["", ""], ""],
-        ["https://videos.pexels.com/video-files/7131825/7131825-sd_506_960_30fps.mp4", "https://images.pexels.com/videos/7131825/pexels-photo-7131825.jpeg?auto=compress&cs=tinysrgb&w=600", ["الراحة", "Resting"], ["قيلولة العصر", "Afternoon nap"], ["التجربة", "Trial"], "#trial"],
-      ] }),
-  },
-  {
-    title: "ضوء القمر (نافذة الخصم)",
-    icon: "sicon-star",
-    name: "sleep-offer",
-    props: { "min-height": "320px" },
-    fields: offerFields({ kicker: ["عرض الليلة فقط", "Tonight only"], title: ["خصم على مرتبتك", "Off your mattress"], text: ["استخدم الكود ونهديك مخدتين مع المرتبة.", "Use the code and get two pillows with the mattress."], percent: ["٢٥٪", "25%"], code: "SUBAT25", note: ["على المراتب المزدوجة فأكبر.", "On double size and up."], button: ["اختر مرتبتك", "Choose your mattress"], image: IMG.pillow }),
   },
 ];
 
