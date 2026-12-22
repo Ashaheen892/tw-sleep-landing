@@ -3193,20 +3193,20 @@
         {
             "id": "d0a55a76-0409-426f-8f55-909d053c32ab",
             "path": "templates.subat",
-            "category_id": "",
+            "category_id": 989286562,
             "primary_color": "#3f4a8a",
-            "thumbnail": "",
-            "is_default": true,
-            "public_preview_url": "https://salla.design/preview/s/m85crlqygtdk/subat"
+            "thumbnail": null,
+            "public_preview_url": "https://salla.design/preview/s/m85crlqygtdk/subat",
+            "is_default": true
         },
         {
             "id": "51dc6db1-75d8-41a3-9b2a-e5f3934daea6",
             "path": "templates.ghaima",
-            "category_id": "",
+            "category_id": null,
             "primary_color": "#6a5aa8",
-            "thumbnail": "",
-            "is_default": false,
-            "public_preview_url": "https://salla.design/preview/s/m85crlqygtdk/ghaima"
+            "thumbnail": null,
+            "public_preview_url": "https://salla.design/preview/s/m85crlqygtdk/ghaima",
+            "is_default": false
         }
     ]
 }
