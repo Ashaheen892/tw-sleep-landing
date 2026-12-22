@@ -84,9 +84,6 @@ export const baseCss = `
 html[data-lp-editing="0"] .sl-empty, html[data-lp-editing="0"] .sl-hint { display: none !important; }
 .sl-host { display: block; width: 100%; min-width: 0; container-type: inline-size; }
 body:has(.sl-host) { background: #f1f0f7; }
-html.sl-mode-light { ${LIGHT} }
-html.sl-mode-dark { ${DARK} }
-html.sl-mode-dark body:has(.sl-host) { background: #0d0f24; }
 .component-card:has(> .sl-host:not(:empty)) { min-height: 0; }
 .sl-root {
   ${LIGHT}
@@ -95,13 +92,8 @@ html.sl-mode-dark body:has(.sl-host) { background: #0d0f24; }
   display: block; box-sizing: border-box; color: var(--ink); background: var(--sl-section-bg, var(--page)); font-family: var(--font-main, inherit); line-height: 1.75;
   -webkit-font-smoothing: antialiased;
 }
-html.sl-kit-font .sl-root { --display:'Noto Nastaliq Urdu', serif; --sans:'Baloo Bhaijaan 2', system-ui, sans-serif; font-family: var(--sans); }
 .sl-root.sl-light { ${LIGHT} }
-.sl-root.sl-dark, html.sl-mode-dark .sl-root.sl-auto { ${DARK} }
-@media (prefers-color-scheme: dark) {
-  html:not(.sl-mode-light) body:has(.sl-host) { background: #0d0f24; }
-  html:not(.sl-mode-light) .sl-root.sl-auto { ${DARK} }
-}
+.sl-root.sl-dark { ${DARK} }
 .sl-root *, .sl-root *::before, .sl-root *::after { box-sizing: border-box; }
 .sl-root img { max-width: 100%; display: block; }
 .sl-root :where(a) { color: inherit; text-decoration: none; }

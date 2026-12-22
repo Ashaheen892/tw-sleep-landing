@@ -1,4 +1,4 @@
-import { L, px, text, area, plain, color, image, url, collection, buyHint, headerFields, footerFields, statsFields, brandsFields, partnersFields, contactFields, reelsFields, offerFields, writeBundle } from "./kit.mjs";
+import { L, px, text, area, plain, color, image, url, collection, buyHint, statsFields, brandsFields, partnersFields, contactFields, reelsFields, offerFields, writeBundle } from "./kit.mjs";
 
 const IMG = {
   hero: px(27638174, 1000),
@@ -13,23 +13,6 @@ const IMG = {
 };
 
 const components = [
-  {
-    title: "رأس سماء الليل",
-    icon: "sicon-store",
-    name: "night-bar",
-    props: { "min-height": "90px" },
-    fields: headerFields({
-      thumbDesc: "المقاس المقترح 136×104 بكسل. تظهر بحجم ٣٤×٢٦ بكسل.",
-      bars: [
-        ["جرّب المرتبة ١٠٠ ليلة في بيتك", "Try the mattress for 100 nights at home", "image", "", IMG.thumb, "right"],
-        ["توصيل وتركيب مجاني", "Free delivery and set-up", "icon", "sicon-shipping-fast", "", "still"],
-        ["ضمان ١٠ سنوات", "10-year warranty", "icon", "sicon-award", "", "right"],
-      ],
-      brand: ["سُبات", "Subat"], mark: ["مراتب ومخدات", "mattresses & pillows"],
-      links: [[["الصلابة", "Firmness"], "#firmness"], [["الطبقات", "Layers"], "#layers"], [["المقاسات", "Sizes"], "#sizes"], [["التجربة", "Trial"], "#trial"]],
-      fontDesc: "الافتراضي خط المتجر من سلة. فعّله فقط إذا أردت خط نستعليق للعناوين وبالو بهيجان للنص.",
-    }),
-  },
   {
     title: "واجهة الحلم",
     icon: "sicon-image",
@@ -243,30 +226,12 @@ const components = [
     props: { "min-height": "320px" },
     fields: offerFields({ kicker: ["عرض الليلة فقط", "Tonight only"], title: ["خصم على مرتبتك", "Off your mattress"], text: ["استخدم الكود ونهديك مخدتين مع المرتبة.", "Use the code and get two pillows with the mattress."], percent: ["٢٥٪", "25%"], code: "SUBAT25", note: ["على المراتب المزدوجة فأكبر.", "On double size and up."], button: ["اختر مرتبتك", "Choose your mattress"], image: IMG.pillow }),
   },
-  {
-    title: "فوتر القمر",
-    icon: "sicon-store",
-    name: "moon-footer",
-    props: { "min-height": "320px" },
-    fields: footerFields({
-      announce: ["١٠٠ ليلة تجربة — توصيل وتركيب مجاني", "100-night trial — free delivery and set-up"],
-      brand: ["سُبات", "Subat"], mark: ["تصبح على خير", "Good night"],
-      about: ["متجر سعودي للمراتب والمخدات ومستلزمات النوم.", "A Saudi store for mattresses, pillows and sleep essentials."],
-      payBg: "#ffffff", payInk: "#1c1f3a", payAccent: "#3f4a8a",
-      col1Title: ["المتجر", "Shop"],
-      col1: [[["الصلابة", "Firmness"], "#firmness"], [["المقاسات", "Sizes"], "#sizes"], [["الطبقات", "Layers"], "#layers"]],
-      col2: [[["التجربة", "Trial"], "#trial"], [["الأسئلة", "Questions"], "#faq"], [["تواصل معنا", "Contact"], "#contact"]],
-      copyright: ["© ٢٠٢٦ سُبات. جميع الحقوق محفوظة.", "© 2026 Subat. All rights reserved."],
-      waMessage: ["مرحباً، عندي سؤال عن المراتب", "Hello, I have a question about mattresses"],
-      waBg: "#3f4a8a", waInk: "#ffffff", topBg: "#e9c46a", topInk: "#1c1f3a",
-    }),
-  },
 ];
 
-const tail = ["sleep-stats", "sleep-brands", "sleep-partners", "sleep-line", "sleep-offer", "moon-footer"];
+const tail = ["sleep-stats", "sleep-brands", "sleep-partners", "sleep-line", "sleep-offer"];
 const templates = [
-  { name: "subat", is_default: true, primary_color: "#3f4a8a", order: ["night-bar", "dream-hero", "firmness-finder", "cycle-clock", "layer-peek", "bed-sizes", "trial-nights", "morning-says", "sleep-reels", "sleep-faq", ...tail] },
-  { name: "ghaima", is_default: false, primary_color: "#6a5aa8", order: ["night-bar", "dream-hero", "bed-sizes", "trial-nights", "morning-says", "sleep-reels", "sleep-faq", ...tail] },
+  { name: "subat", is_default: true, primary_color: "#3f4a8a", order: ["dream-hero", "firmness-finder", "cycle-clock", "layer-peek", "bed-sizes", "trial-nights", "morning-says", "sleep-reels", "sleep-faq", ...tail] },
+  { name: "ghaima", is_default: false, primary_color: "#6a5aa8", order: ["dream-hero", "bed-sizes", "trial-nights", "morning-says", "sleep-reels", "sleep-faq", ...tail] },
 ];
 
 writeBundle({
